@@ -5,41 +5,75 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Analytics%20Engineer%20I-Grupo%20Boticário-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/BigQuery-GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-Analytics%20Engineering-FF694B?style=flat-square&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/São%20Paulo-Brasil-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Freelance-disponível-2ea44f?style=flat-square" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/anneetwo/data_driven_insights.ipynb"><img src="https://img.shields.io/badge/📓-data__driven__insights-333333?style=for-the-badge" /></a>
-  <a href="https://github.com/anneetwo/credit-score-classification"><img src="https://img.shields.io/badge/💳-credit--score--classification-333333?style=for-the-badge" /></a>
-</p>
+<h3 align="center">Transformo dados brutos em pipelines confiáveis, dashboards e decisões de negócio.</h3>
 
 ---
 
-- 📊 Analytics Engineer no **Grupo Boticário**, trabalhando com pipelines de dados em BigQuery/GCP
-- 🔄 Migrei de Relações Internacionais para engenharia de dados há cerca de 1 ano e meio
-- 🎓 Formanda em Relações Internacionais (UFABC) · trilha de Data Science no Bootcamp [RE]Start
-- 🐍 Apaixonada por dados, Python e Machine Learning
+## 👩‍💻 Sobre mim
+
+- 📊 **Analytics Engineer no Grupo Boticário**, construindo pipelines de dados em BigQuery/GCP com SQL, Python e Airflow
+- 🔄 Migrei de Relações Internacionais para dados há cerca de 1 ano e meio, e trago comigo o olhar de negócio e a comunicação clara
+- 🎓 Relações Internacionais (UFABC) · trilha de Data Science no Bootcamp [RE]Start
+- 🐍 Apaixonada por Python, SQL e Machine Learning
 - 🗣️ PT-BR nativo · inglês avançado · espanhol básico · aprendendo Libras
 
-Como uma programadora raiz, não vivo sem café! ☕ Se você quiser trocar uma ideia sobre dados, GCP ou transição de carreira, será um prazer conversar com você. Obrigada por se conectar comigo!
+## 💼 Trabalho freelance
+
+Ajudo pequenas e médias empresas a **entender seus próprios dados**:
+
+- **Dashboards** de vendas, estoque e indicadores (Looker Studio, Power BI, Streamlit)
+- **Organização e automação de dados**: de planilhas soltas para uma base confiável que se atualiza sozinha
+- **Análises sob medida**: clientes, produtos, sazonalidade, previsão de demanda
+- **Modelos de Machine Learning** para classificação e previsão
+
+👉 Veja como eu trabalho no [estudo de caso para freelance](https://github.com/anneetwo/case-freelance-varejo) e me chame pelos contatos abaixo.
 
 ---
 
-📍 São Paulo, Brasil
-📫 github.com/anneetwo
+## 🚀 Projetos em destaque
+
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| ⛽ [**Pipeline de preços de combustíveis (ANP)**](https://github.com/anneetwo/pipeline-combustiveis-anp) | Pipeline de analytics engineering com dados abertos do governo: ingestão automática, modelagem em camadas e testes de qualidade | Python · dbt · DuckDB/BigQuery · GitHub Actions |
+| 📈 [**Dashboard de combustíveis**](https://github.com/anneetwo/dashboard-combustiveis) | Painel interativo sobre o pipeline acima: evolução de preços por estado, produto e bandeira | Streamlit · Plotly |
+| 🛒 [**SQL para negócios: e-commerce Olist**](https://github.com/anneetwo/sql-ecommerce-olist) | Perguntas de negócio respondidas com SQL: retenção, ticket médio, RFM, logística | SQL · DuckDB |
+| 💳 [**Classificação de score de crédito**](https://github.com/anneetwo/credit-score-classification) | Modelo de ML com Regressão Logística, Random Forest e XGBoost, com interpretabilidade via SHAP | Python · scikit-learn · XGBoost · SHAP |
+| 🧾 [**Case freelance: loja de varejo**](https://github.com/anneetwo/case-freelance-varejo) | Projeto ponta a ponta para um cliente: diagnóstico, análise, relatório e recomendações | Python · pandas · relatório executivo |
+| 📊 [**Análise de vendas com Python**](https://github.com/anneetwo/analise-vendas-python) | Meu primeiro projeto: análise exploratória de vendas | Python · pandas · Matplotlib |
 
 ---
 
-### Tecnologias (Technologies)
+## 🛠️ Tecnologias
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="GCP" width="40" height="40"/>&nbsp;
   <img src="https://cdn.simpleicons.org/googlebigquery/4285F4" title="BigQuery" alt="BigQuery" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/dbt/FF694B" title="dbt" alt="dbt" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="SQL" alt="SQL" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" title="Airflow" alt="Airflow" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="pandas" alt="pandas" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" title="scikit-learn" alt="scikit-learn" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" title="Streamlit" alt="Streamlit" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="Jupyter" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="40" height="40"/>
 </p>
 
+---
+
+## 📫 Vamos conversar?
+
+Se você quer trocar uma ideia sobre dados, GCP ou transição de carreira, ou precisa de ajuda com os dados da sua empresa, será um prazer conversar! ☕
+
+<p align="left">
+  <a href="{{LINKEDIN_URL}}"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:{{EMAIL}}"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+📍 São Paulo, Brasil
