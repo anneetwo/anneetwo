@@ -72,8 +72,8 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 Se você quer trocar uma ideia sobre dados, GCP ou transição de carreira, ou precisa de ajuda com os dados da sua empresa, será um prazer conversar! ☕
 
 <p align="left">
-  <a href="{{LINKEDIN_URL}}"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:{{EMAIL}}"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nubiaanne2022/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nubiaanne8@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 📍 São Paulo, Brasil
