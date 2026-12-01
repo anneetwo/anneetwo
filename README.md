@@ -3,18 +3,22 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Analytics%20Engineer%20I-Grupo%20Boticário-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/BigQuery-GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/dbt-Analytics%20Engineering-FF694B?style=flat-square&logo=dbt&logoColor=white" />
-  <img src="https://img.shields.io/badge/São%20Paulo-Brasil-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Freelance-disponível-2ea44f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Analytics%20Engineer%20I-Grupo%20Boticário-FF7EB6?style=flat-square" />
+  <img src="https://img.shields.io/badge/BigQuery-GCP-C084FC?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-Analytics%20Engineering-F472B6?style=flat-square&logo=dbt&logoColor=white" />
+  <img src="https://img.shields.io/badge/São%20Paulo-Brasil-E879F9?style=flat-square" />
+  <img src="https://img.shields.io/badge/Freelance-disponível-DB2777?style=flat-square" />
 </p>
 
-<h3 align="center">Transformo dados brutos em pipelines confiáveis, dashboards e decisões de negócio.</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3500&pause=900&color=DB2777&center=true&vCenter=true&width=600&lines=Transformo+dados+brutos+em+decis%C3%B5es+%E2%9C%A8;SQL+%C2%B7+Python+%C2%B7+dbt+%C2%B7+BigQuery+%F0%9F%92%97;Pipelines+confi%C3%A1veis+e+dashboards+bonitos+%F0%9F%8C%B8" alt="Transformo dados brutos em decisões" />
+</p>
 
----
+<h3 align="center">🌸 Transformo dados brutos em pipelines confiáveis, dashboards e decisões de negócio 🌸</h3>
 
-## 👩‍💻 Sobre mim
+<p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
+
+## 🎀 Sobre mim
 
 - 📊 **Analytics Engineer no Grupo Boticário**, construindo pipelines de dados em BigQuery/GCP com SQL, Python e Airflow
 - 🔄 Migrei de Relações Internacionais para dados há cerca de 1 ano e meio, e trago comigo o olhar de negócio e a comunicação clara
@@ -22,7 +26,7 @@
 - 🐍 Apaixonada por Python, SQL e Machine Learning
 - 🗣️ PT-BR nativo · inglês avançado · espanhol básico · aprendendo Libras
 
-## 💼 Trabalho freelance
+## 💖 Trabalho freelance
 
 Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 
@@ -33,9 +37,9 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 
 👉 Veja como eu trabalho no [estudo de caso para freelance](https://github.com/anneetwo/case-freelance-varejo) e me chame pelos contatos abaixo.
 
----
+<p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
 
-## 🚀 Projetos em destaque
+## ✨ Projetos em destaque
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
@@ -46,9 +50,9 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 | 🧾 [**Case freelance: loja de varejo**](https://github.com/anneetwo/case-freelance-varejo) | Projeto ponta a ponta para um cliente: diagnóstico, análise, relatório e recomendações | Python · pandas · relatório executivo |
 | 📊 [**Análise de vendas com Python**](https://github.com/anneetwo/analise-vendas-python) | Meu primeiro projeto: análise exploratória de vendas | Python · pandas · Matplotlib |
 
----
+<p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
 
-## 🛠️ Tecnologias
+## 🧁 Tecnologias
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
@@ -65,15 +69,15 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="40" height="40"/>
 </p>
 
----
+<p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
 
-## 📫 Vamos conversar?
+## 💌 Vamos conversar?
 
 Se você quer trocar uma ideia sobre dados, GCP ou transição de carreira, ou precisa de ajuda com os dados da sua empresa, será um prazer conversar! ☕
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/nubiaanne2022/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:nubiaanne8@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nubiaanne2022/"><img src="https://img.shields.io/badge/LinkedIn-F472B6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nubiaanne8@gmail.com"><img src="https://img.shields.io/badge/E--mail-C084FC?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-📍 São Paulo, Brasil
+<p align="center">📍 São Paulo, Brasil · feito com 💗 e muito café ☕</p>
