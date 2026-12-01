@@ -46,6 +46,8 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 | Projeto | O que mostra | Stack |
 |---|---|---|
 | ⛽ [**Pipeline de preços de combustíveis (ANP)**](https://github.com/anneetwo/pipeline-combustiveis-anp) | Pipeline de analytics engineering com dados abertos do governo: ingestão automática, modelagem em camadas e testes de qualidade | Python · dbt · DuckDB/BigQuery · GitHub Actions |
+| 🏦 [**Pipeline de inadimplência com PySpark (Banco Central)**](https://github.com/anneetwo/pipeline-credito-bcb-pyspark) | Arquitetura medalhão (bronze, prata, ouro) com dados reais de crédito, checagens de qualidade, testes e notebook para Databricks com tabelas Delta | PySpark · Databricks · Delta Lake · GitHub Actions |
+| ☁️ [**Data lake na AWS com IPCA (IBGE)**](https://github.com/anneetwo/data-lake-aws-ipca) | S3 raw e curated, Lambda disparada por evento, IAM com menor privilégio e infraestrutura em Terraform, testado de ponta a ponta com LocalStack | AWS S3 · Lambda · Terraform · DuckDB |
 | 📈 [**Dashboard de combustíveis**](https://github.com/anneetwo/dashboard-combustiveis) | Painel interativo sobre o pipeline acima: evolução de preços por estado, produto e bandeira · [**ver online**](https://combustiveis-anne.streamlit.app) | Streamlit · Plotly |
 | 🛒 [**SQL para negócios: e-commerce Olist**](https://github.com/anneetwo/sql-ecommerce-olist) | Perguntas de negócio respondidas com SQL: retenção, ticket médio, RFM, logística | SQL · DuckDB |
 | 💳 [**Classificação de score de crédito**](https://github.com/anneetwo/credit-score-classification) | Modelo de ML com Regressão Logística, Random Forest e XGBoost, com interpretabilidade via SHAP | Python · scikit-learn · XGBoost · SHAP |
@@ -61,6 +63,10 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="GCP" width="40" height="40"/>&nbsp;
   <img src="icons/bigquery.svg" title="BigQuery" alt="BigQuery" width="40" height="40"/>&nbsp;
   <img src="icons/dbt.svg" title="dbt" alt="dbt" width="40" height="40"/>&nbsp;
+  <img src="icons/spark.svg" title="PySpark" alt="PySpark" width="40" height="40"/>&nbsp;
+  <img src="icons/databricks.svg" title="Databricks" alt="Databricks" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
+  <img src="icons/terraform.svg" title="Terraform" alt="Terraform" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="SQL" alt="SQL" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" title="Airflow" alt="Airflow" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="pandas" alt="pandas" width="40" height="40"/>&nbsp;
