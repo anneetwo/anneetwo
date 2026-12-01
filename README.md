@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Analytics%20Engineer%20I-Grupo%20Boticário-FF7EB6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Analytics%20Engineer-Dados%20e%20BI-FF7EB6?style=flat-square" />
   <img src="https://img.shields.io/badge/BigQuery-GCP-C084FC?style=flat-square&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/dbt-Analytics%20Engineering-F472B6?style=flat-square&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/São%20Paulo-Brasil-E879F9?style=flat-square" />
@@ -22,7 +22,7 @@
 
 ## 🎀 Sobre mim
 
-- 📊 **Analytics Engineer no Grupo Boticário**, construindo pipelines de dados em BigQuery/GCP com SQL, Python e Airflow
+- 📊 **Analytics Engineer em uma grande empresa de varejo**, construindo pipelines de dados em BigQuery/GCP com SQL, Python e Airflow
 - 🔄 Migrei de Relações Internacionais para dados há cerca de 1 ano e meio, e trago comigo o olhar de negócio e a comunicação clara
 - 🎓 Relações Internacionais (UFABC) · trilha de Data Science no Bootcamp [RE]Start
 - 🐍 Apaixonada por Python, SQL e Machine Learning
