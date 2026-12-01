@@ -14,6 +14,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3500&pause=900&color=DB2777&center=true&vCenter=true&width=600&lines=Transformo+dados+brutos+em+decis%C3%B5es+%E2%9C%A8;SQL+%C2%B7+Python+%C2%B7+dbt+%C2%B7+BigQuery+%F0%9F%92%97;Pipelines+confi%C3%A1veis+e+dashboards+bonitos+%F0%9F%8C%B8" alt="Transformo dados brutos em decisões" />
 </p>
 
+<p align="center"><a href="https://anneetwo.github.io/anneetwo/"><img src="https://img.shields.io/badge/✨%20Meu%20portfólio-anneetwo.github.io-FF7EB6?style=for-the-badge" /></a></p>
+
 <h3 align="center">🌸 Transformo dados brutos em pipelines confiáveis, dashboards e decisões de negócio 🌸</h3>
 
 <p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
@@ -44,7 +46,7 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 | Projeto | O que mostra | Stack |
 |---|---|---|
 | ⛽ [**Pipeline de preços de combustíveis (ANP)**](https://github.com/anneetwo/pipeline-combustiveis-anp) | Pipeline de analytics engineering com dados abertos do governo: ingestão automática, modelagem em camadas e testes de qualidade | Python · dbt · DuckDB/BigQuery · GitHub Actions |
-| 📈 [**Dashboard de combustíveis**](https://github.com/anneetwo/dashboard-combustiveis) | Painel interativo sobre o pipeline acima: evolução de preços por estado, produto e bandeira | Streamlit · Plotly |
+| 📈 [**Dashboard de combustíveis**](https://github.com/anneetwo/dashboard-combustiveis) | Painel interativo sobre o pipeline acima: evolução de preços por estado, produto e bandeira · [**ver online**](https://combustiveis-anne.streamlit.app) | Streamlit · Plotly |
 | 🛒 [**SQL para negócios: e-commerce Olist**](https://github.com/anneetwo/sql-ecommerce-olist) | Perguntas de negócio respondidas com SQL: retenção, ticket médio, RFM, logística | SQL · DuckDB |
 | 💳 [**Classificação de score de crédito**](https://github.com/anneetwo/credit-score-classification) | Modelo de ML com Regressão Logística, Random Forest e XGBoost, com interpretabilidade via SHAP | Python · scikit-learn · XGBoost · SHAP |
 | 🧾 [**Case freelance: loja de varejo**](https://github.com/anneetwo/case-freelance-varejo) | Projeto ponta a ponta para um cliente: diagnóstico, análise, relatório e recomendações | Python · pandas · relatório executivo |
