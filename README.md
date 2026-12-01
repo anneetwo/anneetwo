@@ -73,6 +73,15 @@ Ajudo pequenas e médias empresas a **entender seus próprios dados**:
 
 <p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
 
+## 🐍 Minha cobrinha de commits
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anneetwo/anneetwo/output/cobrinha-dark.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/anneetwo/anneetwo/output/cobrinha.svg" />
+</picture>
+
+<p align="center">· ˚ ✿ ˚ · ♡ · ˚ ✿ ˚ ·</p>
+
 ## 💌 Vamos conversar?
 
 Se você quer trocar uma ideia sobre dados, GCP ou transição de carreira, ou precisa de ajuda com os dados da sua empresa, será um prazer conversar! ☕
